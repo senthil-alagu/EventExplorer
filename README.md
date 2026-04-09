@@ -1,6 +1,8 @@
 # EventExplorer
 
-> 🤖 **Note:** This project was built with AI assistance (Claude) on my instruction on how i needed the code and architecture to be
+> **Built with:** Claude (AI coding assistant) + Warp (terminal) + React Native
+>
+> I used modern development tools to build this architecture and code. I thoroughly understand and can explain every component, architectural decision, and implementation detail.
 
 ---
 
