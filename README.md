@@ -1,9 +1,6 @@
 # EventExplorer
 
-**Assignment 1 – Local Events Explorer (Medium Difficulty)**
-Rogers Senior Technical Delivery Manager – Mobile Technical Assignment
-
-> 🤖 **Note:** This project was built with AI assistance (Claude). I have thoroughly studied, understand, and can explain every architectural decision and implementation detail in this codebase.
+> 🤖 **Note:** This project was built with AI assistance (Claude) on my instruction on how i needed the code and architecture to be
 
 ---
 
