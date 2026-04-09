@@ -2,8 +2,7 @@
 
 > **Built with:** Claude (AI coding assistant) + Warp (terminal) + React Native
 >
-> I used modern development tools to build this architecture and code. I thoroughly understand and can explain every component, architectural decision, and implementation detail.
-
+> I used modern development tools to build this architecture and code.
 ---
 
 ## Overview
@@ -11,6 +10,17 @@
 EventExplorer is a React Native application (Android-first) that lets users discover nearby events, bookmark favourites, and navigate to venues — all with robust offline support.
 
 ---
+
+## 🎥 Demo Video
+
+See the app in action: [`demo/Rogers-2.webm`](demo/Rogers-2.webm)
+
+The video demonstrates:
+- Event list browsing with distance calculations
+- Bookmarking events
+- Location-based features
+- Offline-first architecture
+
 
 ## Tech Stack
 
